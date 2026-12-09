@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 371｜Photo-Cutout Tiny Crew: keeps the photograph and distils its core subject as a crisp photographic cutout on a cool-white ground, keeping its real texture and bright saturated hues while ground and ink stay achromatic. Fingertip-sized black single-line figures with no fill climb, haul and tend the cutout along its edges, with sparse doodle marks hugging the subject. Centred on the lower third beneath empty headroom, two small same-pen handwritten lines act as an inner voice naming a concrete object, action or place in the photo (Simplified characters when Chinese), with one hand-drawn arrow pointing to the subject. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-371 or asks for a photo cutout with tiny line-drawn people, giant-object scale play or creative-ad illustration from a photo.",
+  "short_description": "抠图单线小人：把照片主体精准抠到冷白底上，让指尖大的黑线小人在边缘攀爬照料",
+  "zh-CN": {
+    "name": "抠图单线小人",
+    "tagline": "把照片核心主体抠到洁净冷白底上，让指尖大的黑线小人在边缘攀爬照料。",
+    "look": "上半留着原照片的真实摄影风貌，下半则从照片里提炼出核心主体，精准抠出来放到洁净冷白底上，保留实拍质感。一群指尖大的黑色单线小人借着尺度错位围在主体四周，不填任何颜色，动作直接搭在主体边缘，忙着攀爬、搬运或照料；色相只取自主体本身，高调、高纯鲜亮，与无彩的冷白底和黑线拉开清爽轻快的对比。画面中轴对称，主体和视觉重心压在下三分线，小人和零星简笔符号只贴着主体周边活动，上方留出成片空白。顶部居中用画小人的同一支笔写两行手写小字，像是对照片里具体物件、动作或地点的一句俏皮心声，不写感悟，用中文时一律写简体，再画一根手绘箭头从字指向主体。",
+    "traits": [
+      "实拍抠图与洁净冷白底",
+      "指尖大黑色单线白描小人",
+      "巨物与小人的尺度错位互动",
+      "有彩主体配无彩底线对比",
+      "同支笔两行手写字与手绘箭头"
+    ],
+    "good": [
+      "轮廓清楚、色彩鲜亮的单件或成组小物：一块蛋糕、两杯冰饮、桌上的瓶瓶罐罐、一双雨靴",
+      "姿态生动、能干净抠出的宠物或人像：吐舌头的小狗、打盹的小奶猫、手拿咖啡杯的人",
+      "背景杂乱或桌面显乱的日常实拍，抠掉背景后只留核心主体，在冷白底上更清爽"
+    ],
+    "poor": [
+      "辽阔风景、整条街景或密集人群，缺少能单独抠出来当巨物的核心主体",
+      "主体灰暗低对比、边缘糊成一片，或需要保留原图环境和光影背景的照片",
+      "想给小人填色、在留白处铺满涂鸦、用印刷体大标题，或写长段抒情感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Photo-Cutout Tiny Crew",
+    "tagline": "Cuts your main subject onto a cool-white ground and surrounds its edges with tiny black-line people at work.",
+    "look": "The upper half keeps the photograph as shot, while the lower half distils the core subject into a crisp photographic cutout on a clean cool-white ground, keeping its real texture intact. Through playful scale displacement, a crew of fingertip-sized figures drawn in black single lines with no colour fill climb, haul and tend the giant subject, their actions resting directly on its edges; all colour comes strictly from the bright, high-key, saturated subject itself, creating a crisp chromatic-against-achromatic contrast with the cool-white ground and black ink. The layout holds central-axis symmetry with the subject and visual weight resting on the lower third line, the tiny crew and sparse doodle marks hugging only the subject's perimeter beneath a wide, unbroken band of empty headroom. Centred near the top, two small handwritten lines drawn with the same pen read like a brisk inner voice tied to a concrete object, action or place in the photo — never reflective musings, and using Simplified characters when written in Chinese — with one hand-drawn arrow pointing down to the subject.",
+    "traits": [
+      "Crisp photographic cutout on cool white",
+      "Fingertip-sized black single-line figures",
+      "Giant-object scale-play interaction",
+      "Bright subject against achromatic ground and ink",
+      "Same-pen handwritten lines and single arrow"
+    ],
+    "good": [
+      "Single objects or small groups with clean edges and lively colour: a pastry, two iced drinks, glass bottles on a tray, bright rain boots",
+      "Pets or portraits with clear outlines and expressive poses: a dog sticking out its tongue, sleeping kittens, a person holding a coffee cup",
+      "Everyday photos with busy tables or distracting backdrops that look cleaner once the core subject is cut out onto cool white"
+    ],
+    "poor": [
+      "Wide landscapes, whole streets or dense crowds with no clear core subject to isolate as a giant object",
+      "Dim, muddy or soft-edged photos where the subject blurs into its background, or shots whose original setting must stay",
+      "Requests to colour in the tiny figures, scatter doodles across the empty top space, set printed headlines or add reflective musings"
+    ]
+  },
+  "ja": {
+    "name": "切り抜き線画の小人",
+    "tagline": "写真の主役を冷たい白地へ切り抜き、指先ほどの黒線小人が縁で働く遊び絵にします。",
+    "look": "上半分には元の写真の自然な写りをそのまま残し、下半分では写真から核となる主役だけを抜き出して、澄んだ冷たい白地の上に実写の質感ごとくっきりと切り抜きます。指先ほどの小さな人物たちが塗りつぶしのない黒い単線で描かれ、巨大な主役の縁に直接手足を掛けながら登ったり運んだり世話をしたりし、高明度で鮮やかな主役の色だけを際立たせて無彩色の白地と黒線との爽やかで軽快な対比をつくります。構図は中央軸で左右の釣り合いを取り、主役と重心を下三分線に置いて、小人たちとわずかな簡略記号を主役の周囲だけに寄せ、上部にはひと続きの広い余白を残します。天頭の中央には小人と同じペンで書いた小さな手書き文字を二行添え、写真の具体的な物や動き、場所に寄せた軽やかな心の声のように語り（感傷的な感想は書かず、中国語を使う場合は簡体字のみ）、文字から主役へ向けて手描きの矢印を一本だけ引きます。",
+    "traits": [
+      "実写の質感を保つ冷白地の切り抜き",
+      "塗りなしの黒い単線で描く指先小人",
+      "巨物と小人の縮尺のずれによる絡み",
+      "鮮やかな主役と無彩色の白地・黒線の対比",
+      "同じペンの手書き二行文字と一本の手描き矢印"
+    ],
+    "good": [
+      "輪郭が明瞭で色味の明るい単体や小物のまとまり：ケーキ、二杯の冷たい飲み物、化粧品の小物、鮮やかな雨靴",
+      "姿勢や表情がはっきりしていて切り抜きやすいペットや人物：舌を出す犬、眠る子猫、コーヒーカップを持つ人",
+      "背景や卓上が散らかっていて、周囲を省いて主役だけ冷たい白地に置くとすっきりする日常写真"
+    ],
+    "poor": [
+      "広大な風景や通り全体、人混みなど、巨大な主役として単体で切り出しにくい場面",
+      "全体が暗く低コントラストで輪郭がぼやけた写真や、元の背景や空間をそのまま残したい場合",
+      "小人に色を塗りたい、上部の余白まで落書きで埋めたい、活字の見出しや長い感想文を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "컷아웃 단선 작은 사람",
+    "tagline": "사진 속 주인공을 차가운 흰 바탕에 오려 두고, 손끝만 한 검은 단선 사람들과 어우러지게 합니다.",
+    "look": "위쪽은 원래 사진의 자연스러운 모습을 그대로 두고, 아래쪽은 사진에서 핵심 주체만 골라 실사 질감을 살린 채 깨끗하고 차가운 흰 바탕 위로 정교하게 오려 냅니다. 색을 채우지 않은 검은 단선으로 그린 손끝만 한 작은 사람들이 크기 차이를 살려 거대한 주체의 가장자리에 바로 매달려 오르거나 나르고 돌보며, 색상은 밝고 선명한 주체에서만 끌어와 무채색 바탕과 선 사이에서 산뜻하고 경쾌한 대비를 이룹니다. 화면은 중앙축 대칭으로 균형을 맞추어 주체와 무게중심을 아래 삼분선에 두고, 작은 사람들과 드문드문한 간단한 기호는 주체 둘레에만 바짝 붙여 위쪽에 넓은 여백을 통째로 비워 둡니다. 위쪽 가운데에는 작은 사람을 그린 같은 펜으로 적은 작은 손글씨 두 줄이 사진 속 구체적인 사물이나 동작, 장소에 맞춘 속마음처럼 가볍게 놓이며(감상문은 쓰지 않고 중국어를 쓸 때는 간체자만 사용), 글씨에서 주체를 향해 손으로 그린 화살표 하나가 이어집니다.",
+    "traits": [
+      "실사 질감을 살린 차가운 흰 바탕 컷아웃",
+      "색 채움 없는 검은 단선의 손끝만 한 사람들",
+      "거대한 주체와 작은 사람들의 크기 대비 상호작용",
+      "선명한 주체 색과 무채색 바탕·선의 대비",
+      "같은 펜의 손글씨 두 줄과 손그림 화살표 하나"
+    ],
+    "good": [
+      "윤곽이 또렷하고 색이 밝은 사물이나 작은 묶음: 케이크, 아이스 음료 두 잔, 화장대 소품, 산뜻한 장화",
+      "자세와 표정이 분명해 깔끔하게 오려 낼 수 있는 반려동물이나 인물: 혀를 내민 강아지, 잠든 아기 고양이, 커피 컵을 든 사람",
+      "배경이나 식탁 위가 어수선해 주변을 비우고 주체만 차가운 흰 바탕에 올리면 깔끔해지는 일상 사진"
+    ],
+    "poor": [
+      "넓은 풍경, 거리 전체, 많은 인파처럼 하나의 거대한 주체로 떼어 내기 어려운 사진",
+      "어둡고 탁하거나 윤곽이 흐려 깔끔히 오려 내기 어려운 사진, 또는 원래 배경과 공간을 살려야 하는 경우",
+      "작은 사람에게 색을 칠하거나, 위쪽 여백까지 낙서로 채우거나, 인쇄체 큰 제목과 긴 감상문을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "صورة مقصوصة وطاقم خطي صغير",
+    "tagline": "يقصّ العنصر الرئيس على أرضية بيضاء باردة، ويحيط حوافه بأشخاص خطيين صغار يتسلقونه ويعتنون به.",
+    "look": "يحافظ النصف العلوي على مظهر الصورة الفوتوغرافية الحقيقية، بينما يستخلص النصف السفلي العنصر الأساسي ويقصّه بدقة مع بقاء ملمسه الفوتوغرافي فوق أرضية بيضاء باردة ونقية. يلتف حول هذا العنصر العملاق طاقم من أشخاص صغار بحجم طرف الإصبع مرسومين بخط أسود مفرد بلا تلوين، تتكئ حركاتهم مباشرة على حوافه بين التسلق والحمل والعناية، وتُؤخذ الألوان كلها من العنصر نفسه بسطوع ونقاء عاليين في مقابل أرضية وخطوط لا لونية تصنع تبايناً منعشاً وخفيفاً. يقوم التكوين على تماثل محوري متوازن يستقر فيه العنصر وثقله البصري عند خط الثلث السفلي، ولا تتجمع الشخصيات والرموز التخطيطية القليلة إلا بمحاذاة محيطه لتبقى المساحة العلوية فراغاً متصلاً. وفي أعلى الوسط يستقر سطران صغيران بخط يدوي رُسم بالقلم نفسه الذي رسم الشخصيات، بصيغة حديث نفس خفيف يستمد موضوعه من شيء أو فعل أو مكان محدد في الصورة بلا تأملات إنشائية (وتُكتب الصينية بالأحرف المبسطة عند استخدامها)، ويشير سهم مرسوم باليد من الكلمات نحو العنصر.",
+    "traits": [
+      "قصّ فوتوغرافي دقيق على أرضية بيضاء باردة",
+      "أشخاص صغار بخط أسود مفرد بلا تلوين",
+      "تفاعل طريف بتفاوت المقياس على حواف العنصر",
+      "تباين بين عنصر زاهٍ وأرضية وخطوط لا لونية",
+      "سطران بخط يدوي بالقلم نفسه وسهم مرسوم باليد"
+    ],
+    "good": [
+      "عنصر واحد أو مجموعة صغيرة واضحة الحواف وزاهية الألوان: قطعة حلوى، كوبان من المشروبات المثلجة، قوارير زجاجية، حذاء مطر ملون",
+      "حيوانات أليفة أو صور شخصية بوضعيات معبّرة يسهل قصّها: كلب يخرج لسانه، قطط صغيرة نائمة، شخص يحمل كوب قهوة",
+      "صور يومية ذات خلفية مزدحمة أو طاولة فوضوية تبدو أنقى بعد عزل العنصر الأساسي على الأبيض البارد"
+    ],
+    "poor": [
+      "المناظر الطبيعية الواسعة أو الشوارع الكاملة أو الحشود الكثيفة التي تفتقر إلى عنصر أساسي واحد يمكن عزله كجسم عملاق",
+      "الصور الداكنة أو باهتة التباين أو ذات الحواف الضبابية، أو الحالات التي تتطلب الإبقاء على الخلفية الأصلية والمكان",
+      "الرغبة في تلوين الشخصيات الصغيرة، أو ملء الفراغ العلوي بالرسومات، أو وضع عناوين مطبعية كبيرة أو عبارات تأملية طويلة"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 371"
+  short_description: "抠图单线小人：把照片主体精准抠到冷白底上，让指尖大的黑线小人在边缘攀爬照料"
+  default_prompt: "Use $xxd-panel-371 to turn my photo into Photo-Cutout Tiny Crew artwork."
